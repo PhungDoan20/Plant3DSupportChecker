@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    Version="2.0.0"
+                    ProductCode="{9D4E7B21-6A38-4F12-B5C3-202620270001}"
+                    Name="Plant3DSupportChecker"
+                    Description="Check AutoCAD Plant 3D Pipe Supports on Structure (Tab 1), Auxiliary Structure-to-Frame XREF Connectivity via BFS (Tab 2), and Structure-Frame Hard Clash Detection with 3D Transient Markers &amp; Zoom/Select (Tab 3)."
+                    Author="Plant3D Tooling">
+  <CompanyDetails Name="Plant3D Tooling" />
+
+  <!-- AutoCAD Plant 3D 2026 (R25.1 / .NET 8.0) -->
+  <Components Description="Plant 3D 2026 (.NET 8.0)">
+    <RuntimeRequirements SupportPath="./Contents/2026"
+                         Platform="AutoCAD|Plant3D"
+                         SeriesMin="R25.1"
+                         SeriesMax="R25.1"
+                         OS="Win64" />
+    <ComponentEntry AppName="Plant3DSupportChecker"
+                    AppType=".NET"
+                    Version="2.0.0"
+                    ModuleName="./Contents/2026/Plant3DSupportChecker.dll"
+                    AppDescription="Support-on-Structure, Structure-to-Frame Connectivity &amp; Clash Checker for Plant 3D 2026"
+                    LoadOnAutoCADStartup="True"
+                    LoadOnCommandInvocation="True">
+      <Commands GroupName="Plant3DSupportChecker_Commands">
+        <Command Local="CHECKSUPPORT" Global="CHECKSUPPORT" />
+        <Command Local="CHECKSUPPORT_SCAN" Global="CHECKSUPPORT_SCAN" />
+        <Command Local="CHECKSUPPORT_CLOSE" Global="CHECKSUPPORT_CLOSE" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+
+  <!-- AutoCAD Plant 3D 2027 (R26.0 / .NET 10.0) -->
+  <Components Description="Plant 3D 2027 (.NET 10.0)">
+    <RuntimeRequirements SupportPath="./Contents/2027"
+                         Platform="AutoCAD|Plant3D"
+                         SeriesMin="R26.0"
+                         SeriesMax="R26.0"
+                         OS="Win64" />
+    <ComponentEntry AppName="Plant3DSupportChecker"
+                    AppType=".NET"
+                    Version="2.0.0"
+                    ModuleName="./Contents/2027/Plant3DSupportChecker.dll"
+                    AppDescription="Support-on-Structure, Structure-to-Frame Connectivity &amp; Clash Checker for Plant 3D 2027"
+                    LoadOnAutoCADStartup="True"
+                    LoadOnCommandInvocation="True">
+      <Commands GroupName="Plant3DSupportChecker_Commands">
+        <Command Local="CHECKSUPPORT" Global="CHECKSUPPORT" />
+        <Command Local="CHECKSUPPORT_SCAN" Global="CHECKSUPPORT_SCAN" />
+        <Command Local="CHECKSUPPORT_CLOSE" Global="CHECKSUPPORT_CLOSE" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>

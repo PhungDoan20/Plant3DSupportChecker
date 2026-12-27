@@ -1,0 +1,19 @@
+# .NET build artifacts
+bin/
+obj/
+dist/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
